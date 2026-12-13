@@ -1,0 +1,2398 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      こもれび珈琲｜自家焙煎のコーヒー豆とドリップバッグ（サンプルLP）
+    </title>
+    <meta
+      name="description"
+      content="大阪の小さな焙煎所「こもれび珈琲」のオンラインストア紹介ページ。※架空の店舗・商品によるWeb制作サンプルです。"
+    />
+    <meta
+      property="og:title"
+      content="こもれび珈琲｜自家焙煎のコーヒー豆（サンプルLP）"
+    />
+    <meta
+      property="og:description"
+      content="焙煎から7日以内にお届け。3つの質問で、あなたに合う豆がわかります。※架空の店舗によるサンプルです。"
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Noto+Sans+JP:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --cream: #f7f0e5;
+        --kraft: #eadbc4;
+        --kraft2: #dcc7a8;
+        --ink: #3a2317;
+        --brown: #6b4430;
+        --terra: #c9623a;
+        --terra-d: #a84c29;
+        --olive: #6f7a4f;
+        --sky: #8fb3b0;
+        --white: #fffdf9;
+        --radius: 18px;
+        --en: "Fraunces", Georgia, serif;
+        --round: "Zen Maru Gothic", "Noto Sans JP", sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "Noto Sans JP", sans-serif;
+        color: var(--ink);
+        background: var(--cream);
+        line-height: 1.85;
+        font-size: 16px;
+        -webkit-font-smoothing: antialiased;
+        word-break: auto-phrase;
+        text-wrap: pretty;
+      }
+      img,
+      svg {
+        display: block;
+        max-width: 100%;
+      }
+      a {
+        color: inherit;
+      }
+      button {
+        font: inherit;
+        cursor: pointer;
+      }
+      .wrap {
+        width: min(1080px, 100% - 40px);
+        margin-inline: auto;
+      }
+      .paper {
+        background-color: var(--kraft);
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .22 0 0 0 0 .12 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      }
+
+      /* ===== header ===== */
+      .header {
+        position: sticky;
+        top: 0;
+        z-index: 30;
+        background: rgba(247, 240, 229, 0.92);
+        backdrop-filter: blur(8px);
+        border-bottom: 1px dashed rgba(58, 35, 23, 0.25);
+      }
+      .header .wrap {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 60px;
+      }
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+      }
+      .logo b {
+        font-family: var(--round);
+        font-size: 18px;
+        letter-spacing: 0.06em;
+      }
+      .logo small {
+        display: block;
+        font-family: var(--en);
+        font-size: 10px;
+        letter-spacing: 0.18em;
+        color: var(--brown);
+        line-height: 1;
+      }
+      .nav {
+        display: none;
+        gap: 28px;
+        font-size: 14px;
+        font-weight: 500;
+      }
+      .nav a {
+        text-decoration: none;
+      }
+      .nav a:hover {
+        color: var(--terra);
+      }
+      .header .btn-s {
+        font-size: 13px;
+        font-weight: 700;
+        text-decoration: none;
+        background: var(--ink);
+        color: var(--cream);
+        padding: 8px 16px;
+        border-radius: 999px;
+      }
+
+      /* ===== hero ===== */
+      .hero {
+        position: relative;
+        overflow: hidden;
+        padding: 36px 0 56px;
+      }
+      .hero .wrap {
+        display: grid;
+        gap: 24px;
+      }
+      .hero-tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--terra-d);
+        border: 1.5px solid var(--terra);
+        border-radius: 999px;
+        padding: 4px 14px;
+        background: var(--white);
+      }
+      .hero h1 {
+        font-family: var(--round);
+        font-weight: 700;
+        font-size: clamp(34px, 9vw, 64px);
+        line-height: 1.35;
+        letter-spacing: 0.02em;
+        margin: 18px 0 16px;
+      }
+      .hero h1 .mark {
+        background: linear-gradient(
+          transparent 62%,
+          rgba(201, 98, 58, 0.28) 62%
+        );
+        padding: 0 0.06em;
+      }
+      .hero-lead {
+        font-size: 16px;
+        color: var(--brown);
+        max-width: 30em;
+      }
+      .hero-cta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 26px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        min-height: 54px;
+        padding: 0 28px;
+        border-radius: 999px;
+        font-weight: 700;
+        font-size: 16px;
+        text-decoration: none;
+        border: 0;
+        transition:
+          transform 0.15s ease,
+          box-shadow 0.15s ease,
+          background 0.15s;
+      }
+      .btn-main {
+        background: var(--terra);
+        color: #fff;
+        box-shadow: 0 5px 0 var(--terra-d);
+      }
+      .btn-main:hover {
+        transform: translateY(2px);
+        box-shadow: 0 3px 0 var(--terra-d);
+      }
+      .btn-sub {
+        background: var(--white);
+        color: var(--ink);
+        border: 2px solid var(--ink);
+      }
+      .btn-sub:hover {
+        background: var(--ink);
+        color: var(--cream);
+      }
+      .btn .arrow {
+        transition: transform 0.2s;
+      }
+      .btn:hover .arrow {
+        transform: translateX(4px);
+      }
+
+      .hero-art {
+        position: relative;
+        max-width: 440px;
+        margin-inline: auto;
+        width: 100%;
+      }
+      .stamp {
+        position: absolute;
+        left: -4px;
+        bottom: 6px;
+        width: 104px;
+        height: 104px;
+        z-index: 2;
+        animation: spin 22s linear infinite;
+      }
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+      .steam path {
+        animation: steam 3.2s ease-in-out infinite;
+        transform-origin: center;
+        opacity: 0;
+      }
+      .steam path:nth-child(2) {
+        animation-delay: 1s;
+      }
+      .steam path:nth-child(3) {
+        animation-delay: 2s;
+      }
+      @keyframes steam {
+        0% {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        40% {
+          opacity: 0.75;
+        }
+        100% {
+          opacity: 0;
+          transform: translateY(-14px);
+        }
+      }
+      .drop {
+        animation: drop 2.4s ease-in infinite;
+      }
+      @keyframes drop {
+        0% {
+          transform: translateY(0);
+          opacity: 0;
+        }
+        15% {
+          opacity: 1;
+        }
+        80% {
+          transform: translateY(30px);
+          opacity: 1;
+        }
+        100% {
+          transform: translateY(34px);
+          opacity: 0;
+        }
+      }
+
+      .hero-facts {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+        margin-top: 30px;
+      }
+      .fact {
+        background: var(--white);
+        border-radius: 14px;
+        padding: 12px 8px;
+        text-align: center;
+        border: 1.5px solid rgba(58, 35, 23, 0.12);
+      }
+      .fact b {
+        display: block;
+        font-family: var(--en);
+        font-size: 26px;
+        line-height: 1.1;
+        color: var(--terra-d);
+      }
+      .fact b small {
+        font-family: "Noto Sans JP";
+        font-size: 12px;
+        margin-left: 2px;
+        color: var(--ink);
+      }
+      .fact span {
+        font-size: 11.5px;
+        line-height: 1.5;
+        display: block;
+        margin-top: 4px;
+      }
+
+      /* ===== section common ===== */
+      section {
+        padding: 80px 0;
+      }
+      .sec-head {
+        margin-bottom: 36px;
+      }
+      .sec-no {
+        font-family: var(--en);
+        font-size: 14px;
+        font-weight: 500;
+        letter-spacing: 0.2em;
+        color: var(--terra-d);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .sec-no::after {
+        content: "";
+        height: 1px;
+        width: 40px;
+        background: currentColor;
+      }
+      .sec-head h2 {
+        font-family: var(--round);
+        font-weight: 700;
+        font-size: clamp(26px, 6.4vw, 40px);
+        line-height: 1.45;
+        margin-top: 10px;
+      }
+      .sec-head p {
+        margin-top: 12px;
+        color: var(--brown);
+      }
+
+      /* ===== story / points ===== */
+      .points {
+        display: grid;
+        gap: 18px;
+      }
+      .point {
+        position: relative;
+        background: var(--white);
+        border-radius: var(--radius);
+        padding: 26px 22px 24px;
+        border: 2px solid var(--ink);
+        box-shadow: 6px 6px 0 var(--ink);
+      }
+      .point-num {
+        position: absolute;
+        top: -16px;
+        left: 18px;
+        background: var(--terra);
+        color: #fff;
+        font-family: var(--en);
+        font-weight: 700;
+        font-size: 15px;
+        padding: 2px 14px;
+        border-radius: 999px;
+      }
+      .point-icon {
+        width: 64px;
+        height: 64px;
+        margin-bottom: 10px;
+      }
+      .point h3 {
+        font-family: var(--round);
+        font-size: 20px;
+        line-height: 1.5;
+        margin-bottom: 8px;
+      }
+      .point p {
+        font-size: 15px;
+        color: var(--brown);
+      }
+
+      /* ===== quiz ===== */
+      .quiz {
+        background: var(--ink);
+        color: var(--cream);
+        border-radius: 28px;
+        padding: 34px 22px;
+        position: relative;
+        overflow: hidden;
+      }
+      .quiz .sec-no {
+        color: #f0a27f;
+      }
+      .quiz .sec-head p {
+        color: #d9c8b3;
+      }
+      .quiz-box {
+        background: rgba(255, 255, 255, 0.06);
+        border-radius: 20px;
+        padding: 22px 18px;
+      }
+      .q-progress {
+        display: flex;
+        gap: 6px;
+        margin-bottom: 16px;
+      }
+      .q-progress i {
+        flex: 1;
+        height: 6px;
+        border-radius: 9px;
+        background: rgba(255, 255, 255, 0.18);
+        transition: background 0.3s;
+      }
+      .q-progress i.on {
+        background: #f0a27f;
+      }
+      .q-title {
+        font-family: var(--round);
+        font-size: 19px;
+        line-height: 1.55;
+        margin-bottom: 16px;
+      }
+      .q-title small {
+        display: block;
+        font-family: var(--en);
+        font-size: 13px;
+        letter-spacing: 0.15em;
+        color: #f0a27f;
+      }
+      .q-options {
+        display: grid;
+        gap: 10px;
+      }
+      .q-options button {
+        text-align: left;
+        background: var(--cream);
+        color: var(--ink);
+        border: 0;
+        border-radius: 14px;
+        padding: 14px 16px;
+        font-weight: 500;
+        font-size: 15px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        transition:
+          transform 0.12s,
+          background 0.12s;
+      }
+      .q-options button:hover {
+        transform: translateX(4px);
+        background: #fff;
+      }
+      .q-options button .emoji {
+        font-size: 22px;
+        line-height: 1;
+      }
+      .q-result {
+        display: none;
+      }
+      .q-result.show {
+        display: block;
+        animation: pop 0.45s cubic-bezier(0.2, 1.4, 0.4, 1);
+      }
+      @keyframes pop {
+        from {
+          transform: scale(0.92);
+          opacity: 0;
+        }
+        to {
+          transform: none;
+          opacity: 1;
+        }
+      }
+      .q-result .r-label {
+        font-size: 13px;
+        color: #f0a27f;
+        font-weight: 700;
+      }
+      .q-result h3 {
+        font-family: var(--round);
+        font-size: 24px;
+        line-height: 1.45;
+        margin: 4px 0 10px;
+      }
+      .q-result p {
+        font-size: 15px;
+        color: #e8dccb;
+      }
+      .q-result .r-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 18px;
+      }
+      .q-result .btn {
+        min-height: 48px;
+        font-size: 15px;
+      }
+      .btn-ghost {
+        background: transparent;
+        color: var(--cream);
+        border: 1.5px solid rgba(255, 255, 255, 0.5);
+      }
+      .btn-ghost:hover {
+        background: rgba(255, 255, 255, 0.1);
+      }
+
+      /* ===== beans ===== */
+      .beans {
+        display: grid;
+        gap: 22px;
+      }
+      .bean {
+        background: var(--white);
+        border-radius: var(--radius);
+        overflow: hidden;
+        border: 1.5px solid rgba(58, 35, 23, 0.15);
+        transition:
+          box-shadow 0.3s,
+          transform 0.3s;
+        scroll-margin-top: 90px;
+      }
+      .bean.picked {
+        box-shadow: 0 0 0 4px var(--terra);
+        transform: translateY(-4px);
+      }
+      .bean-visual {
+        height: 210px;
+        display: grid;
+        place-items: center;
+        position: relative;
+      }
+      .bean-visual svg {
+        height: 180px;
+        width: auto;
+      }
+      .bean-roast {
+        position: absolute;
+        left: 14px;
+        top: 14px;
+        font-size: 12px;
+        font-weight: 700;
+        background: var(--white);
+        padding: 3px 12px;
+        border-radius: 999px;
+      }
+      .picked-badge {
+        position: absolute;
+        right: 14px;
+        top: 14px;
+        font-size: 12px;
+        font-weight: 700;
+        background: var(--terra);
+        color: #fff;
+        padding: 3px 12px;
+        border-radius: 999px;
+        display: none;
+      }
+      .bean.picked .picked-badge {
+        display: block;
+      }
+      .bean-body {
+        padding: 20px 20px 24px;
+      }
+      .bean-body h3 {
+        font-family: var(--round);
+        font-size: 21px;
+      }
+      .bean-body .en {
+        font-family: var(--en);
+        font-size: 13px;
+        letter-spacing: 0.12em;
+        color: var(--brown);
+      }
+      .bean-body .note {
+        font-size: 14.5px;
+        color: var(--brown);
+        margin: 10px 0 14px;
+      }
+      .taste {
+        display: grid;
+        gap: 7px;
+        font-size: 13px;
+        margin-bottom: 16px;
+      }
+      .taste div {
+        display: grid;
+        grid-template-columns: 3em 1fr;
+        align-items: center;
+        gap: 10px;
+      }
+      .dots {
+        display: flex;
+        gap: 5px;
+      }
+      .dots i {
+        width: 100%;
+        height: 8px;
+        border-radius: 9px;
+        background: var(--kraft);
+      }
+      .dots i.on {
+        background: var(--brown);
+      }
+      .bean-foot {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 10px;
+        border-top: 1px dashed rgba(58, 35, 23, 0.25);
+        padding-top: 14px;
+      }
+      .price {
+        font-family: var(--en);
+        font-size: 26px;
+        font-weight: 700;
+        line-height: 1;
+      }
+      .price small {
+        font-family: "Noto Sans JP";
+        font-size: 12px;
+        font-weight: 500;
+        margin-left: 4px;
+        color: var(--brown);
+      }
+      .bean-foot a {
+        font-size: 14px;
+        font-weight: 700;
+        text-decoration: none;
+        background: var(--ink);
+        color: var(--cream);
+        padding: 10px 16px;
+        border-radius: 999px;
+        white-space: nowrap;
+      }
+      .bean-foot a:hover {
+        background: var(--terra);
+      }
+
+      /* ===== gift ===== */
+      .gift {
+        display: grid;
+        gap: 26px;
+        align-items: center;
+        background: var(--white);
+        border-radius: 28px;
+        padding: 30px 22px;
+        border: 2px dashed var(--terra);
+      }
+      .gift-art {
+        max-width: 320px;
+        margin-inline: auto;
+        width: 100%;
+      }
+      .gift h3 {
+        font-family: var(--round);
+        font-size: 24px;
+        line-height: 1.5;
+      }
+      .gift ul {
+        list-style: none;
+        margin: 14px 0 18px;
+        display: grid;
+        gap: 8px;
+        font-size: 15px;
+      }
+      .gift li {
+        display: flex;
+        gap: 10px;
+      }
+      .gift li::before {
+        content: "";
+        flex: 0 0 18px;
+        height: 18px;
+        margin-top: 4px;
+        border-radius: 50%;
+        background: var(--olive)
+          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.6 2.5L13 6.5' stroke='white' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+          center/100% no-repeat;
+      }
+      .gift .price {
+        font-size: 34px;
+      }
+      .gift-note {
+        font-size: 13px;
+        color: var(--brown);
+        margin-top: 6px;
+      }
+
+      /* ===== brew ===== */
+      .steps {
+        display: grid;
+        gap: 14px;
+        counter-reset: s;
+      }
+      .step {
+        display: grid;
+        grid-template-columns: 76px 1fr;
+        gap: 16px;
+        align-items: center;
+        background: var(--white);
+        border-radius: 16px;
+        padding: 16px;
+      }
+      .step-icon {
+        width: 76px;
+        height: 76px;
+        border-radius: 50%;
+        background: var(--cream);
+        display: grid;
+        place-items: center;
+      }
+      .step-icon svg {
+        width: 46px;
+        height: 46px;
+      }
+      .step h3 {
+        font-family: var(--round);
+        font-size: 17px;
+        line-height: 1.5;
+      }
+      .step h3::before {
+        counter-increment: s;
+        content: "STEP " counter(s);
+        display: block;
+        font-family: var(--en);
+        font-size: 12px;
+        letter-spacing: 0.15em;
+        color: var(--terra-d);
+      }
+      .step p {
+        font-size: 14px;
+        color: var(--brown);
+        margin-top: 2px;
+      }
+      .recipe {
+        margin-top: 22px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        justify-content: center;
+      }
+      .recipe span {
+        background: var(--ink);
+        color: var(--cream);
+        font-size: 13px;
+        padding: 6px 14px;
+        border-radius: 999px;
+      }
+      .recipe span b {
+        color: #f0a27f;
+        margin-left: 4px;
+      }
+
+      /* ===== shop ===== */
+      .shop {
+        display: grid;
+        gap: 24px;
+      }
+      .shop-map {
+        border-radius: var(--radius);
+        overflow: hidden;
+        border: 2px solid var(--ink);
+        background: #e9e2d2;
+      }
+      .shop-info dl {
+        display: grid;
+        grid-template-columns: 5.5em 1fr;
+        row-gap: 12px;
+        font-size: 15px;
+      }
+      .shop-info dt {
+        font-weight: 700;
+      }
+      .shop-info dd {
+        color: var(--brown);
+      }
+      .shop-info .small {
+        font-size: 12.5px;
+      }
+
+      /* ===== faq ===== */
+      .faq {
+        display: grid;
+        gap: 12px;
+      }
+      .faq details {
+        background: var(--white);
+        border-radius: 14px;
+        border: 1.5px solid rgba(58, 35, 23, 0.12);
+      }
+      .faq summary {
+        list-style: none;
+        cursor: pointer;
+        padding: 18px 52px 18px 18px;
+        position: relative;
+        font-weight: 700;
+        font-size: 15.5px;
+        line-height: 1.6;
+        display: flex;
+        gap: 10px;
+      }
+      .faq summary::-webkit-details-marker {
+        display: none;
+      }
+      .faq summary::before {
+        content: "Q";
+        font-family: var(--en);
+        color: var(--terra-d);
+        font-size: 18px;
+        line-height: 1.4;
+      }
+      .faq summary::after {
+        content: "";
+        position: absolute;
+        right: 20px;
+        top: 50%;
+        width: 12px;
+        height: 12px;
+        margin-top: -8px;
+        border-right: 2px solid var(--ink);
+        border-bottom: 2px solid var(--ink);
+        transform: rotate(45deg);
+        transition: transform 0.25s;
+      }
+      .faq details[open] summary::after {
+        transform: rotate(-135deg);
+        margin-top: -2px;
+      }
+      .faq .a {
+        padding: 0 18px 18px 46px;
+        font-size: 14.5px;
+        color: var(--brown);
+      }
+
+      /* ===== final cta ===== */
+      .final {
+        text-align: center;
+        padding: 84px 0 110px;
+        position: relative;
+        overflow: hidden;
+      }
+      .final h2 {
+        font-family: var(--round);
+        font-size: clamp(26px, 7vw, 42px);
+        line-height: 1.5;
+      }
+      .final p {
+        color: var(--brown);
+        margin: 14px auto 28px;
+        max-width: 28em;
+      }
+      .final .beans-deco {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        opacity: 0.5;
+      }
+      .final .sec-no::after {
+        display: none;
+      }
+
+      /* ===== footer ===== */
+      footer {
+        background: var(--ink);
+        color: #d9c8b3;
+        padding: 40px 0 110px;
+        font-size: 13px;
+      }
+      footer .logo b {
+        color: var(--cream);
+      }
+      footer .logo small {
+        color: #c9b49a;
+      }
+      .disclaimer {
+        margin-top: 18px;
+        padding: 12px 14px;
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        border-radius: 10px;
+        line-height: 1.7;
+      }
+      .copy {
+        margin-top: 16px;
+        font-family: var(--en);
+        letter-spacing: 0.08em;
+        font-size: 12px;
+      }
+
+      /* ===== fixed cta (SP) ===== */
+      .fixed-cta {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        z-index: 40;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        background: var(--ink);
+        color: var(--cream);
+        border-radius: 999px;
+        padding: 8px 8px 8px 20px;
+        box-shadow: 0 10px 30px rgba(58, 35, 23, 0.3);
+        transition:
+          opacity 0.3s,
+          transform 0.3s;
+      }
+      .fixed-cta.hide {
+        opacity: 0;
+        transform: translateY(20px);
+        pointer-events: none;
+      }
+      .fixed-cta span {
+        font-size: 12.5px;
+        line-height: 1.4;
+        flex: 1;
+      }
+      .fixed-cta span b {
+        display: block;
+        font-size: 14px;
+        color: #f0a27f;
+      }
+      .fixed-cta a {
+        background: var(--terra);
+        color: #fff;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 14px;
+        padding: 12px 18px;
+        border-radius: 999px;
+        white-space: nowrap;
+      }
+
+      /* ===== fade ===== */
+      .fade {
+        opacity: 0;
+        transform: translateY(24px);
+        transition:
+          opacity 0.7s ease,
+          transform 0.7s ease;
+      }
+      .fade.in {
+        opacity: 1;
+        transform: none;
+      }
+
+      /* ===== responsive ===== */
+      @media (min-width: 760px) {
+        .nav {
+          display: flex;
+        }
+        .hero {
+          padding: 60px 0 80px;
+        }
+        .hero .wrap {
+          grid-template-columns: 1.1fr 0.9fr;
+          align-items: center;
+          gap: 40px;
+        }
+        .hero-facts {
+          max-width: 460px;
+        }
+        .fact span {
+          font-size: 12.5px;
+        }
+        .points {
+          grid-template-columns: repeat(3, 1fr);
+          gap: 24px;
+        }
+        .quiz {
+          padding: 56px 48px;
+        }
+        .quiz-inner {
+          display: grid;
+          grid-template-columns: 0.9fr 1.1fr;
+          gap: 40px;
+          align-items: center;
+        }
+        .quiz .sec-head {
+          margin-bottom: 0;
+        }
+        .beans {
+          grid-template-columns: repeat(3, 1fr);
+        }
+        .gift {
+          grid-template-columns: 0.8fr 1.2fr;
+          padding: 44px 48px;
+          gap: 40px;
+        }
+        .steps {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .shop {
+          grid-template-columns: 1.1fr 0.9fr;
+          align-items: center;
+          gap: 40px;
+        }
+        .faq {
+          max-width: 760px;
+        }
+        .fixed-cta {
+          display: none;
+        }
+        footer {
+          padding-bottom: 40px;
+        }
+        section {
+          padding: 100px 0;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          animation: none !important;
+          transition: none !important;
+          scroll-behavior: auto !important;
+        }
+        .fade {
+          opacity: 1;
+          transform: none;
+        }
+        .steam path {
+          opacity: 0.6;
+        }
+      }
+      .sp-br {
+        display: inline;
+      }
+      @media (min-width: 760px) {
+        .sp-br {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div class="wrap">
+        <a href="#top" class="logo" aria-label="こもれび珈琲 トップへ">
+          <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+            <circle cx="17" cy="17" r="16" fill="#3A2317" />
+            <ellipse
+              cx="17"
+              cy="17"
+              rx="6.5"
+              ry="9.5"
+              fill="#C9623A"
+              transform="rotate(25 17 17)"
+            />
+            <path
+              d="M14.5 9.5c3 3.5 3 11.5 4.8 15"
+              stroke="#3A2317"
+              stroke-width="1.6"
+              fill="none"
+              stroke-linecap="round"
+            />
+          </svg>
+          <span><small>KOMOREBI COFFEE</small><b>こもれび珈琲</b></span>
+        </a>
+        <nav class="nav" aria-label="ページ内リンク">
+          <a href="#story">こだわり</a>
+          <a href="#quiz">豆診断</a>
+          <a href="#beans">商品</a>
+          <a href="#brew">淹れ方</a>
+          <a href="#shop">店舗</a>
+        </nav>
+        <a href="#beans" class="btn-s">オンラインストア</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ===== HERO ===== -->
+      <section class="hero">
+        <div class="wrap">
+          <div>
+            <span class="hero-tag">
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                aria-hidden="true"
+              >
+                <circle
+                  cx="7"
+                  cy="7"
+                  r="6"
+                  fill="none"
+                  stroke="#C9623A"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M7 3.5V7l2.4 1.6"
+                  stroke="#C9623A"
+                  stroke-width="1.5"
+                  fill="none"
+                  stroke-linecap="round"
+                />
+              </svg>
+              焙煎から7日以内にお届け
+            </span>
+            <h1>
+              朝の一杯を、<br /><span class="mark">ちょっと特別に。</span>
+            </h1>
+            <p class="hero-lead">
+              大阪の小さな焙煎所から、焼きたての豆をお届けします。<br
+                class="sp-br"
+              />好みがわからなくても大丈夫。3つの質問で、あなたに合う豆が見つかります。
+            </p>
+            <div class="hero-cta">
+              <a href="#quiz" class="btn btn-main"
+                >30秒で豆を診断する
+                <span class="arrow" aria-hidden="true">→</span></a
+              >
+              <a href="#beans" class="btn btn-sub">商品を見る</a>
+            </div>
+            <div class="hero-facts">
+              <div class="fact">
+                <b>7<small>日以内</small></b
+                ><span>焙煎してから<br />発送まで</span>
+              </div>
+              <div class="fact">
+                <b>80<small>円</small></b
+                ><span>1杯あたりの<br />目安</span>
+              </div>
+              <div class="fact">
+                <b>3<small>種類</small></b
+                ><span>迷わない<br />ブレンド</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-art">
+            <svg class="stamp" viewBox="0 0 120 120" aria-hidden="true">
+              <defs>
+                <path
+                  id="circ"
+                  d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"
+                />
+              </defs>
+              <circle
+                cx="60"
+                cy="60"
+                r="58"
+                fill="#FFFDF9"
+                stroke="#3A2317"
+                stroke-width="2"
+              />
+              <text
+                font-family="Fraunces, Georgia, serif"
+                font-size="12.5"
+                letter-spacing="3.2"
+                fill="#3A2317"
+              >
+                <textPath href="#circ">
+                  SMALL BATCH ROASTERY · OSAKA · SINCE 2019 ·
+                </textPath>
+              </text>
+              <ellipse
+                cx="60"
+                cy="60"
+                rx="10"
+                ry="15"
+                fill="#C9623A"
+                transform="rotate(25 60 60)"
+              />
+              <path
+                d="M56 48c4.5 5 4.5 18 7.5 24"
+                stroke="#FFFDF9"
+                stroke-width="2"
+                fill="none"
+                stroke-linecap="round"
+              />
+            </svg>
+            <svg
+              viewBox="0 0 400 400"
+              role="img"
+              aria-label="ドリッパーでコーヒーを淹れているイラスト"
+            >
+              <circle cx="200" cy="215" r="170" fill="#EADBC4" />
+              <circle
+                cx="200"
+                cy="215"
+                r="170"
+                fill="none"
+                stroke="#3A2317"
+                stroke-width="2"
+                stroke-dasharray="4 8"
+              />
+              <!-- leaves -->
+              <g fill="#6F7A4F">
+                <path d="M58 150c30-30 70-20 80 5-30 20-62 18-80-5z" />
+                <path
+                  d="M330 120c-12 36-46 52-70 38 8-32 38-48 70-38z"
+                  fill="#8A9566"
+                />
+                <path
+                  d="M70 300c20-26 56-28 70-8-22 22-52 24-70 8z"
+                  fill="#8A9566"
+                />
+              </g>
+              <!-- kettle stream -->
+              <path
+                d="M282 64c-30 6-62 26-80 66"
+                stroke="#8FB3B0"
+                stroke-width="5"
+                fill="none"
+                stroke-linecap="round"
+                opacity=".8"
+              />
+              <!-- kettle -->
+              <g transform="translate(262 20)">
+                <path
+                  d="M20 30h70a6 6 0 0 1 6 6v34a26 26 0 0 1-26 26H40a26 26 0 0 1-26-26V36a6 6 0 0 1 6-6z"
+                  fill="#3A2317"
+                />
+                <path
+                  d="M18 46C2 42-8 32 20 44"
+                  stroke="#3A2317"
+                  stroke-width="7"
+                  fill="none"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M16 50c-14-6-24 0-36 10"
+                  stroke="#3A2317"
+                  stroke-width="6"
+                  fill="none"
+                  stroke-linecap="round"
+                />
+                <rect
+                  x="44"
+                  y="20"
+                  width="22"
+                  height="12"
+                  rx="4"
+                  fill="#C9623A"
+                />
+                <path
+                  d="M92 44c18 0 18 30 0 34"
+                  stroke="#3A2317"
+                  stroke-width="7"
+                  fill="none"
+                  stroke-linecap="round"
+                />
+              </g>
+              <!-- dripper -->
+              <path
+                d="M130 140h140l-38 72h-64z"
+                fill="#FFFDF9"
+                stroke="#3A2317"
+                stroke-width="4"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M150 140l30 54M200 140v62M250 140l-30 54"
+                stroke="#3A2317"
+                stroke-width="2"
+                opacity=".25"
+              />
+              <rect
+                x="120"
+                y="132"
+                width="160"
+                height="12"
+                rx="6"
+                fill="#C9623A"
+                stroke="#3A2317"
+                stroke-width="4"
+              />
+              <rect
+                x="158"
+                y="210"
+                width="84"
+                height="12"
+                rx="4"
+                fill="#3A2317"
+              />
+              <!-- drops -->
+              <circle class="drop" cx="200" cy="230" r="4" fill="#6B4430" />
+              <!-- server / mug -->
+              <path
+                d="M138 226h124v92a40 40 0 0 1-40 40h-44a40 40 0 0 1-40-40z"
+                fill="#FFFDF9"
+                stroke="#3A2317"
+                stroke-width="4"
+              />
+              <path
+                d="M142 272h116v46a36 36 0 0 1-36 36h-44a36 36 0 0 1-36-36z"
+                fill="#6B4430"
+              />
+              <path
+                d="M262 250c34 0 34 56 0 58"
+                stroke="#3A2317"
+                stroke-width="8"
+                fill="none"
+                stroke-linecap="round"
+              />
+              <!-- beans -->
+              <g fill="#6B4430">
+                <ellipse
+                  cx="96"
+                  cy="366"
+                  rx="10"
+                  ry="14"
+                  transform="rotate(-30 96 366)"
+                />
+                <ellipse
+                  cx="318"
+                  cy="350"
+                  rx="10"
+                  ry="14"
+                  transform="rotate(30 318 350)"
+                />
+                <ellipse
+                  cx="342"
+                  cy="374"
+                  rx="8"
+                  ry="12"
+                  transform="rotate(-10 342 374)"
+                />
+              </g>
+              <g
+                stroke="#EADBC4"
+                stroke-width="2"
+                fill="none"
+                stroke-linecap="round"
+              >
+                <path d="M92 356c4 6 4 14 8 20" />
+                <path d="M314 340c6 6 4 14 8 20" />
+                <path d="M340 365c3 5 3 12 5 17" />
+              </g>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== STORY ===== -->
+      <section id="story" class="paper">
+        <div class="wrap">
+          <div class="sec-head fade">
+            <div class="sec-no">No.01 OUR STORY</div>
+            <h2>毎日飲むものだから、<br />「ちょうどいい」を大切に。</h2>
+            <p>
+              高すぎず、むずかしすぎず。家で淹れても、ちゃんとおいしい。そのための3つのこだわりです。
+            </p>
+          </div>
+          <div class="points">
+            <article class="point fade">
+              <span class="point-num">01</span>
+              <svg class="point-icon" viewBox="0 0 64 64" aria-hidden="true">
+                <circle cx="32" cy="32" r="30" fill="#EADBC4" />
+                <rect
+                  x="18"
+                  y="20"
+                  width="28"
+                  height="30"
+                  rx="4"
+                  fill="#3A2317"
+                />
+                <rect
+                  x="22"
+                  y="14"
+                  width="20"
+                  height="8"
+                  rx="3"
+                  fill="#C9623A"
+                />
+                <circle cx="32" cy="35" r="8" fill="#EADBC4" />
+                <path
+                  d="M28 35c2-4 6-4 8 0"
+                  stroke="#C9623A"
+                  stroke-width="2.4"
+                  fill="none"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <h3>注文を受けてから、少しずつ焙煎</h3>
+              <p>
+                一度にたくさん焼かず、週に3回、小さな焙煎機で焼いています。焙煎から7日以内に発送するので、香りがいちばん立つ時期に届きます。
+              </p>
+            </article>
+            <article class="point fade">
+              <span class="point-num">02</span>
+              <svg class="point-icon" viewBox="0 0 64 64" aria-hidden="true">
+                <circle cx="32" cy="32" r="30" fill="#EADBC4" />
+                <path
+                  d="M20 22h24l-2 26a4 4 0 0 1-4 4H26a4 4 0 0 1-4-4z"
+                  fill="#FFFDF9"
+                  stroke="#3A2317"
+                  stroke-width="2.5"
+                />
+                <path d="M22 32h20" stroke="#3A2317" stroke-width="2.5" />
+                <path
+                  d="M44 28c7 0 7 12 0 12"
+                  stroke="#3A2317"
+                  stroke-width="2.5"
+                  fill="none"
+                />
+                <text
+                  x="32"
+                  y="47"
+                  text-anchor="middle"
+                  font-family="Fraunces, Georgia, serif"
+                  font-weight="700"
+                  font-size="11"
+                  fill="#C9623A"
+                >
+                  ¥80
+                </text>
+              </svg>
+              <h3>1杯あたり約80円。毎日続けられる価格</h3>
+              <p>
+                200gで約15杯分。カフェで1杯買うより、ずっと手軽です。毎朝飲んでも、無理なく続けられる値段にしています。
+              </p>
+            </article>
+            <article class="point fade">
+              <span class="point-num">03</span>
+              <svg class="point-icon" viewBox="0 0 64 64" aria-hidden="true">
+                <circle cx="32" cy="32" r="30" fill="#EADBC4" />
+                <circle
+                  cx="22"
+                  cy="30"
+                  r="7"
+                  fill="#F0C9A8"
+                  stroke="#3A2317"
+                  stroke-width="2"
+                />
+                <circle
+                  cx="32"
+                  cy="30"
+                  r="7"
+                  fill="#C9623A"
+                  stroke="#3A2317"
+                  stroke-width="2"
+                />
+                <circle
+                  cx="42"
+                  cy="30"
+                  r="7"
+                  fill="#3A2317"
+                  stroke="#3A2317"
+                  stroke-width="2"
+                />
+                <path
+                  d="M18 44h28"
+                  stroke="#3A2317"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <h3>種類は3つだけ。だから迷わない</h3>
+              <p>
+                すっきり・バランス・しっかりの3種類に絞りました。豆の名前や産地を知らなくても、味の好みだけで選べます。
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== QUIZ ===== -->
+      <section id="quiz">
+        <div class="wrap">
+          <div class="quiz fade">
+            <div class="quiz-inner">
+              <div class="sec-head">
+                <div class="sec-no">No.02 BEAN FINDER</div>
+                <h2>3つの質問で、<br />あなたの豆がわかります。</h2>
+                <p>
+                  直感で選んでください。結果に合わせて、下の商品から1つをおすすめします。
+                </p>
+              </div>
+              <div class="quiz-box" aria-live="polite">
+                <div class="q-progress" aria-hidden="true">
+                  <i class="on"></i><i></i><i></i>
+                </div>
+                <div id="q-area"></div>
+                <div class="q-result" id="q-result">
+                  <div class="r-label">あなたにおすすめなのは</div>
+                  <h3 id="r-name"></h3>
+                  <p id="r-text"></p>
+                  <div class="r-actions">
+                    <a href="#beans" class="btn btn-main" id="r-go"
+                      >この豆を見る
+                      <span class="arrow" aria-hidden="true">→</span></a
+                    >
+                    <button type="button" class="btn btn-ghost" id="r-retry">
+                      もう一度診断する
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== BEANS ===== -->
+      <section id="beans" class="paper">
+        <div class="wrap">
+          <div class="sec-head fade">
+            <div class="sec-no">No.03 LINEUP</div>
+            <h2>こもれび珈琲の、3つのブレンド</h2>
+            <p>すべて200g（約15杯分）。豆のまま・粉にするかを選べます。</p>
+          </div>
+          <div class="beans">
+            <article class="bean fade" id="bean-asa">
+              <div class="bean-visual" style="background: #f3dcc4">
+                <span class="bean-roast">浅煎り</span
+                ><span class="picked-badge">あなたにおすすめ</span>
+                <svg viewBox="0 0 140 180" aria-hidden="true">
+                  <path
+                    d="M26 26h88l6 140a6 6 0 0 1-6 6H26a6 6 0 0 1-6-6z"
+                    fill="#FFFDF9"
+                    stroke="#3A2317"
+                    stroke-width="3"
+                  />
+                  <path
+                    d="M26 26l8-14h72l8 14"
+                    fill="#EADBC4"
+                    stroke="#3A2317"
+                    stroke-width="3"
+                    stroke-linejoin="round"
+                  />
+                  <circle cx="70" cy="92" r="32" fill="#F0B48A" />
+                  <circle
+                    cx="70"
+                    cy="92"
+                    r="32"
+                    fill="none"
+                    stroke="#3A2317"
+                    stroke-width="2"
+                    stroke-dasharray="3 5"
+                  />
+                  <circle cx="70" cy="86" r="11" fill="#FFFDF9" />
+                  <g stroke="#FFFDF9" stroke-width="3" stroke-linecap="round">
+                    <path
+                      d="M70 68v-5M70 109v-5M52 86h-5M93 86h-5M57 73l-3-3M86 102l-3-3M57 99l-3 3M86 70l-3 3"
+                    />
+                  </g>
+                  <text
+                    x="70"
+                    y="146"
+                    text-anchor="middle"
+                    font-family="Fraunces, Georgia, serif"
+                    font-size="13"
+                    font-weight="700"
+                    fill="#3A2317"
+                  >
+                    ASAMOYA
+                  </text>
+                </svg>
+              </div>
+              <div class="bean-body">
+                <div class="en">ASAMOYA BLEND</div>
+                <h3>朝もやブレンド</h3>
+                <p class="note">
+                  オレンジのような明るい酸味で、後味はすっきり。ブラックで飲みたい朝に。
+                </p>
+                <div class="taste">
+                  <div>酸味<span class="dots" data-v="4"></span></div>
+                  <div>苦味<span class="dots" data-v="2"></span></div>
+                  <div>コク<span class="dots" data-v="2"></span></div>
+                </div>
+                <div class="bean-foot">
+                  <div class="price">¥1,400<small>税込 / 200g</small></div>
+                  <a href="#final">カートに入れる</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="bean fade" id="bean-komo">
+              <div class="bean-visual" style="background: #e2d3b5">
+                <span class="bean-roast">中煎り</span
+                ><span class="picked-badge">あなたにおすすめ</span>
+                <svg viewBox="0 0 140 180" aria-hidden="true">
+                  <path
+                    d="M26 26h88l6 140a6 6 0 0 1-6 6H26a6 6 0 0 1-6-6z"
+                    fill="#FFFDF9"
+                    stroke="#3A2317"
+                    stroke-width="3"
+                  />
+                  <path
+                    d="M26 26l8-14h72l8 14"
+                    fill="#EADBC4"
+                    stroke="#3A2317"
+                    stroke-width="3"
+                    stroke-linejoin="round"
+                  />
+                  <circle cx="70" cy="92" r="32" fill="#8A9566" />
+                  <circle
+                    cx="70"
+                    cy="92"
+                    r="32"
+                    fill="none"
+                    stroke="#3A2317"
+                    stroke-width="2"
+                    stroke-dasharray="3 5"
+                  />
+                  <path
+                    d="M52 100c10-24 26-30 38-26-4 16-20 28-38 26z"
+                    fill="#FFFDF9"
+                  />
+                  <path
+                    d="M56 98c10-8 18-14 28-20"
+                    stroke="#8A9566"
+                    stroke-width="2"
+                    fill="none"
+                    stroke-linecap="round"
+                  />
+                  <text
+                    x="70"
+                    y="146"
+                    text-anchor="middle"
+                    font-family="Fraunces, Georgia, serif"
+                    font-size="13"
+                    font-weight="700"
+                    fill="#3A2317"
+                  >
+                    KOMOREBI
+                  </text>
+                </svg>
+              </div>
+              <div class="bean-body">
+                <div class="en">KOMOREBI BLEND</div>
+                <h3>こもれびブレンド</h3>
+                <p class="note">
+                  ナッツとキャラメルのような甘い香り。酸味も苦味もほどよい、お店の定番です。
+                </p>
+                <div class="taste">
+                  <div>酸味<span class="dots" data-v="3"></span></div>
+                  <div>苦味<span class="dots" data-v="3"></span></div>
+                  <div>コク<span class="dots" data-v="3"></span></div>
+                </div>
+                <div class="bean-foot">
+                  <div class="price">¥1,300<small>税込 / 200g</small></div>
+                  <a href="#final">カートに入れる</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="bean fade" id="bean-yoru">
+              <div class="bean-visual" style="background: #cdbba6">
+                <span class="bean-roast">深煎り</span
+                ><span class="picked-badge">あなたにおすすめ</span>
+                <svg viewBox="0 0 140 180" aria-hidden="true">
+                  <path
+                    d="M26 26h88l6 140a6 6 0 0 1-6 6H26a6 6 0 0 1-6-6z"
+                    fill="#3A2317"
+                    stroke="#3A2317"
+                    stroke-width="3"
+                  />
+                  <path
+                    d="M26 26l8-14h72l8 14"
+                    fill="#6B4430"
+                    stroke="#3A2317"
+                    stroke-width="3"
+                    stroke-linejoin="round"
+                  />
+                  <circle cx="70" cy="92" r="32" fill="#2A190F" />
+                  <circle
+                    cx="70"
+                    cy="92"
+                    r="32"
+                    fill="none"
+                    stroke="#EADBC4"
+                    stroke-width="2"
+                    stroke-dasharray="3 5"
+                  />
+                  <path
+                    d="M78 74a18 18 0 1 0 8 26 15 15 0 0 1-8-26z"
+                    fill="#F0C9A8"
+                  />
+                  <circle cx="56" cy="78" r="2" fill="#EADBC4" />
+                  <circle cx="88" cy="84" r="1.6" fill="#EADBC4" />
+                  <circle cx="60" cy="108" r="1.6" fill="#EADBC4" />
+                  <text
+                    x="70"
+                    y="146"
+                    text-anchor="middle"
+                    font-family="Fraunces, Georgia, serif"
+                    font-size="13"
+                    font-weight="700"
+                    fill="#EADBC4"
+                  >
+                    YOFUKASHI
+                  </text>
+                </svg>
+              </div>
+              <div class="bean-body">
+                <div class="en">YOFUKASHI BLEND</div>
+                <h3>夜ふかしブレンド</h3>
+                <p class="note">
+                  ビターチョコのような苦味と、しっかりしたコク。ミルクを入れても味がぼやけません。
+                </p>
+                <div class="taste">
+                  <div>酸味<span class="dots" data-v="1"></span></div>
+                  <div>苦味<span class="dots" data-v="5"></span></div>
+                  <div>コク<span class="dots" data-v="4"></span></div>
+                </div>
+                <div class="bean-foot">
+                  <div class="price">¥1,400<small>税込 / 200g</small></div>
+                  <a href="#final">カートに入れる</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== GIFT ===== -->
+      <section id="gift">
+        <div class="wrap">
+          <div class="gift fade">
+            <div class="gift-art">
+              <svg
+                viewBox="0 0 320 260"
+                role="img"
+                aria-label="ドリップバッグのギフトボックスのイラスト"
+              >
+                <ellipse cx="160" cy="236" rx="130" ry="14" fill="#EADBC4" />
+                <rect
+                  x="40"
+                  y="96"
+                  width="240"
+                  height="136"
+                  rx="10"
+                  fill="#C9623A"
+                  stroke="#3A2317"
+                  stroke-width="3"
+                />
+                <rect
+                  x="40"
+                  y="96"
+                  width="240"
+                  height="30"
+                  rx="8"
+                  fill="#A84C29"
+                  stroke="#3A2317"
+                  stroke-width="3"
+                />
+                <rect
+                  x="146"
+                  y="96"
+                  width="28"
+                  height="136"
+                  fill="#F0C9A8"
+                  stroke="#3A2317"
+                  stroke-width="3"
+                />
+                <g transform="translate(160 92)">
+                  <path
+                    d="M0 0c-30-34-62-14-40 6 10 8 26 2 40-6z"
+                    fill="#F0C9A8"
+                    stroke="#3A2317"
+                    stroke-width="3"
+                  />
+                  <path
+                    d="M0 0c30-34 62-14 40 6-10 8-26 2-40-6z"
+                    fill="#F0C9A8"
+                    stroke="#3A2317"
+                    stroke-width="3"
+                  />
+                  <circle
+                    r="9"
+                    fill="#F0C9A8"
+                    stroke="#3A2317"
+                    stroke-width="3"
+                  />
+                </g>
+                <!-- drip bags -->
+                <g transform="translate(62 60) rotate(-10)">
+                  <rect
+                    width="54"
+                    height="66"
+                    rx="4"
+                    fill="#FFFDF9"
+                    stroke="#3A2317"
+                    stroke-width="3"
+                  />
+                  <circle cx="27" cy="38" r="12" fill="#F0B48A" />
+                </g>
+                <g transform="translate(212 52) rotate(9)">
+                  <rect
+                    width="54"
+                    height="66"
+                    rx="4"
+                    fill="#FFFDF9"
+                    stroke="#3A2317"
+                    stroke-width="3"
+                  />
+                  <circle cx="27" cy="38" r="12" fill="#3A2317" />
+                </g>
+                <text
+                  x="96"
+                  y="186"
+                  text-anchor="middle"
+                  font-family="Fraunces, Georgia, serif"
+                  font-size="17"
+                  font-weight="700"
+                  fill="#FFFDF9"
+                >
+                  GIFT
+                </text>
+                <text
+                  x="226"
+                  y="186"
+                  text-anchor="middle"
+                  font-family="Fraunces, Georgia, serif"
+                  font-size="17"
+                  font-weight="700"
+                  fill="#FFFDF9"
+                >
+                  ×10
+                </text>
+              </svg>
+            </div>
+            <div>
+              <div class="sec-no">No.04 GIFT</div>
+              <h3>ドリップバッグ<br />ギフトボックス（10個入り）</h3>
+              <ul>
+                <li>3種類のブレンドを、飲み比べできる詰め合わせ</li>
+                <li>カップにのせてお湯を注ぐだけ。道具はいりません</li>
+                <li>のし・メッセージカードを無料でおつけします</li>
+              </ul>
+              <div class="price">¥2,200<small>税込</small></div>
+              <p class="gift-note">送料520円／5,000円以上のご注文で送料無料</p>
+              <div class="hero-cta">
+                <a href="#final" class="btn btn-main"
+                  >ギフトを選ぶ
+                  <span class="arrow" aria-hidden="true">→</span></a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== BREW ===== -->
+      <section id="brew" class="paper">
+        <div class="wrap">
+          <div class="sec-head fade">
+            <div class="sec-no">No.05 HOW TO BREW</div>
+            <h2>おうちで、おいしく淹れるコツ</h2>
+            <p>
+              特別な道具がなくても大丈夫。いちばん大事なのは「蒸らし」です。
+            </p>
+          </div>
+          <div class="steps">
+            <div class="step fade">
+              <div class="step-icon">
+                <svg viewBox="0 0 46 46" aria-hidden="true">
+                  <path
+                    d="M8 18h30l-4 20a4 4 0 0 1-4 3H16a4 4 0 0 1-4-3z"
+                    fill="#FFFDF9"
+                    stroke="#3A2317"
+                    stroke-width="2.5"
+                  />
+                  <path d="M14 18c2-6 16-6 18 0" fill="#6B4430" />
+                  <text
+                    x="23"
+                    y="35"
+                    text-anchor="middle"
+                    font-family="Fraunces, Georgia, serif"
+                    font-weight="700"
+                    font-size="10"
+                    fill="#C9623A"
+                  >
+                    15g
+                  </text>
+                </svg>
+              </div>
+              <div>
+                <h3>粉を15gはかる</h3>
+                <p>中挽きの粉で、カップ1杯（約200ml）分です。</p>
+              </div>
+            </div>
+            <div class="step fade">
+              <div class="step-icon">
+                <svg viewBox="0 0 46 46" aria-hidden="true">
+                  <rect
+                    x="12"
+                    y="8"
+                    width="10"
+                    height="30"
+                    rx="5"
+                    fill="#FFFDF9"
+                    stroke="#3A2317"
+                    stroke-width="2.5"
+                  />
+                  <circle
+                    cx="17"
+                    cy="36"
+                    r="6"
+                    fill="#C9623A"
+                    stroke="#3A2317"
+                    stroke-width="2.5"
+                  />
+                  <path
+                    d="M17 32V20"
+                    stroke="#C9623A"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                  />
+                  <text
+                    x="34"
+                    y="28"
+                    text-anchor="middle"
+                    font-family="Fraunces, Georgia, serif"
+                    font-weight="700"
+                    font-size="10"
+                    fill="#3A2317"
+                  >
+                    90°
+                  </text>
+                </svg>
+              </div>
+              <div>
+                <h3>お湯は沸騰から少し待つ</h3>
+                <p>90℃くらいが目安。沸いてから1分ほど置けばOKです。</p>
+              </div>
+            </div>
+            <div class="step fade">
+              <div class="step-icon">
+                <svg viewBox="0 0 46 46" aria-hidden="true">
+                  <circle
+                    cx="23"
+                    cy="24"
+                    r="15"
+                    fill="#FFFDF9"
+                    stroke="#3A2317"
+                    stroke-width="2.5"
+                  />
+                  <path
+                    d="M23 14v10l6 4"
+                    stroke="#C9623A"
+                    stroke-width="2.8"
+                    fill="none"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M19 6h8"
+                    stroke="#3A2317"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <div>
+                <h3>少しだけ注いで、30秒蒸らす</h3>
+                <p>粉全体が湿るくらい注いで待ちます。ふくらんだら成功です。</p>
+              </div>
+            </div>
+            <div class="step fade">
+              <div class="step-icon">
+                <svg viewBox="0 0 46 46" aria-hidden="true">
+                  <path
+                    d="M10 14h26l-7 14H17z"
+                    fill="#FFFDF9"
+                    stroke="#3A2317"
+                    stroke-width="2.5"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M12 30h22v6a5 5 0 0 1-5 5H17a5 5 0 0 1-5-5z"
+                    fill="#6B4430"
+                  />
+                  <g fill="#C9623A">
+                    <circle cx="16" cy="8" r="2" />
+                    <circle cx="23" cy="8" r="2" />
+                    <circle cx="30" cy="8" r="2" />
+                  </g>
+                </svg>
+              </div>
+              <div>
+                <h3>3回に分けて注ぐ</h3>
+                <p>「の」の字を描くようにゆっくり。合計240mlで完成です。</p>
+              </div>
+            </div>
+          </div>
+          <div class="recipe fade" aria-label="基本のレシピ">
+            <span>粉<b>15g</b></span
+            ><span>お湯<b>240ml</b></span
+            ><span>温度<b>90℃</b></span
+            ><span>時間<b>約3分</b></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== SHOP ===== -->
+      <section id="shop">
+        <div class="wrap">
+          <div class="sec-head fade">
+            <div class="sec-no">No.06 OUR SHOP</div>
+            <h2>焙煎所のとなりで、<br />コーヒースタンドもやっています</h2>
+          </div>
+          <div class="shop">
+            <div class="shop-map fade">
+              <svg
+                viewBox="0 0 480 300"
+                role="img"
+                aria-label="店舗周辺のイラスト地図"
+              >
+                <rect width="480" height="300" fill="#E9E2D2" />
+                <g fill="#DCCFB8">
+                  <rect x="20" y="20" width="120" height="80" rx="6" />
+                  <rect x="170" y="20" width="140" height="80" rx="6" />
+                  <rect x="340" y="20" width="120" height="80" rx="6" />
+                  <rect x="20" y="140" width="120" height="140" rx="6" />
+                  <rect x="340" y="140" width="120" height="60" rx="6" />
+                  <rect x="340" y="220" width="120" height="60" rx="6" />
+                </g>
+                <rect
+                  x="170"
+                  y="140"
+                  width="140"
+                  height="140"
+                  rx="6"
+                  fill="#C9D3B4"
+                />
+                <g fill="#8A9566">
+                  <circle cx="200" cy="175" r="10" />
+                  <circle cx="230" cy="250" r="12" />
+                  <circle cx="285" cy="190" r="9" />
+                  <circle cx="270" cy="255" r="8" />
+                </g>
+                <path
+                  d="M0 120h480M155 0v300M325 0v300"
+                  stroke="#FFFDF9"
+                  stroke-width="18"
+                />
+                <path
+                  d="M0 120h480M155 0v300M325 0v300"
+                  stroke="#E9E2D2"
+                  stroke-width="2"
+                  stroke-dasharray="10 10"
+                />
+                <text
+                  x="240"
+                  y="216"
+                  text-anchor="middle"
+                  font-family="Noto Sans JP, sans-serif"
+                  font-size="13"
+                  fill="#5B6640"
+                >
+                  こもれび公園
+                </text>
+                <text
+                  x="60"
+                  y="115"
+                  font-family="Noto Sans JP, sans-serif"
+                  font-size="11"
+                  fill="#6B4430"
+                >
+                  ○○駅 2番出口 →
+                </text>
+                <g transform="translate(400 132)">
+                  <path
+                    d="M0 0c-16 0-26-12-26-26a26 26 0 0 1 52 0C26-12 16 0 0 0z"
+                    fill="#C9623A"
+                    stroke="#3A2317"
+                    stroke-width="3"
+                    transform="translate(0 30) scale(1)"
+                  />
+                  <circle cy="4" r="9" fill="#FFFDF9" />
+                </g>
+                <rect
+                  x="350"
+                  y="170"
+                  width="100"
+                  height="26"
+                  rx="13"
+                  fill="#3A2317"
+                />
+                <text
+                  x="400"
+                  y="188"
+                  text-anchor="middle"
+                  font-family="Noto Sans JP, sans-serif"
+                  font-size="12"
+                  font-weight="700"
+                  fill="#F7F0E5"
+                >
+                  こもれび珈琲
+                </text>
+              </svg>
+            </div>
+            <div class="shop-info fade">
+              <dl>
+                <dt>住所</dt>
+                <dd>
+                  〒000-0000 大阪府大阪市○○区○○ 1-2-3<br /><span class="small"
+                    >※架空の住所です</span
+                  >
+                </dd>
+                <dt>アクセス</dt>
+                <dd>○○駅 2番出口から徒歩4分</dd>
+                <dt>営業時間</dt>
+                <dd>8:00〜18:00（L.O. 17:30）</dd>
+                <dt>定休日</dt>
+                <dd>水曜日</dd>
+                <dt>席数</dt>
+                <dd>カウンター6席・テイクアウト可</dd>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section id="faq" class="paper">
+        <div class="wrap">
+          <div class="sec-head fade">
+            <div class="sec-no">No.07 FAQ</div>
+            <h2>よくあるご質問</h2>
+          </div>
+          <div class="faq">
+            <details class="fade">
+              <summary>コーヒーミルを持っていません。</summary>
+              <div class="a">
+                ご注文時に「粉にする」を選んでいただければ、ハンドドリップ用の中挽きにしてお届けします。フレンチプレス用などのご希望も、備考欄にご記入ください。
+              </div>
+            </details>
+            <details class="fade">
+              <summary>届いた豆は、どのくらいもちますか？</summary>
+              <div class="a">
+                豆のままなら約1か月、粉なら約2週間がおいしく飲める目安です。袋の空気を抜いてチャックを閉め、直射日光の当たらない場所で保存してください。
+              </div>
+            </details>
+            <details class="fade">
+              <summary>注文してから、いつ届きますか？</summary>
+              <div class="a">
+                焙煎日（月・水・金）に合わせて発送します。ご注文から2〜5日ほどでお届けします。
+              </div>
+            </details>
+            <details class="fade">
+              <summary>定期便はありますか？</summary>
+              <div class="a">
+                毎月1回、お好きなブレンドをお届けする定期便をご用意しています。いつでもお休み・解約ができます。
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== FINAL CTA ===== -->
+      <section class="final" id="final">
+        <svg
+          class="beans-deco"
+          viewBox="0 0 400 300"
+          preserveAspectRatio="xMidYMid slice"
+          aria-hidden="true"
+        >
+          <g fill="#DCC7A8">
+            <ellipse
+              cx="30"
+              cy="40"
+              rx="12"
+              ry="17"
+              transform="rotate(-25 30 40)"
+            />
+            <ellipse
+              cx="370"
+              cy="60"
+              rx="10"
+              ry="14"
+              transform="rotate(30 370 60)"
+            />
+            <ellipse
+              cx="350"
+              cy="250"
+              rx="13"
+              ry="18"
+              transform="rotate(-15 350 250)"
+            />
+            <ellipse
+              cx="50"
+              cy="240"
+              rx="9"
+              ry="13"
+              transform="rotate(40 50 240)"
+            />
+          </g>
+        </svg>
+        <div class="wrap fade">
+          <div class="sec-no" style="justify-content: center">
+            — ONLINE STORE —
+          </div>
+          <h2>まずは、いちばん気になる<br />1袋から。</h2>
+          <p>
+            5,000円以上のご注文で送料無料。焙煎したての香りを、ぜひご自宅で。
+          </p>
+          <a href="#top" class="btn btn-main"
+            >オンラインストアへ
+            <span class="arrow" aria-hidden="true">→</span></a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <a href="#top" class="logo">
+          <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+            <circle cx="17" cy="17" r="16" fill="#F7F0E5" />
+            <ellipse
+              cx="17"
+              cy="17"
+              rx="6.5"
+              ry="9.5"
+              fill="#C9623A"
+              transform="rotate(25 17 17)"
+            />
+            <path
+              d="M14.5 9.5c3 3.5 3 11.5 4.8 15"
+              stroke="#F7F0E5"
+              stroke-width="1.6"
+              fill="none"
+              stroke-linecap="round"
+            />
+          </svg>
+          <span><small>KOMOREBI COFFEE</small><b>こもれび珈琲</b></span>
+        </a>
+        <p class="disclaimer">
+          このページは、Web制作のサンプルとして作成したものです。店舗名・住所・商品・価格はすべて架空で、実在の店舗とは関係ありません。購入ボタンなどのリンク先は、ページ内の移動のみです。
+        </p>
+        <p class="copy">© KOMOREBI COFFEE (sample)</p>
+      </div>
+    </footer>
+
+    <div class="fixed-cta" id="fixed-cta">
+      <span><b>好みの豆がわからない方へ</b>30秒の診断で見つかります</span>
+      <a href="#quiz">診断する</a>
+    </div>
+
+    <script>
+      (() => {
+        // taste dots
+        document.querySelectorAll(".dots").forEach((el) => {
+          const v = +el.dataset.v;
+          el.setAttribute("role", "img");
+          el.setAttribute("aria-label", `5段階中${v}`);
+          el.innerHTML = Array.from(
+            { length: 5 },
+            (_, i) => `<i class="${i < v ? "on" : ""}"></i>`,
+          ).join("");
+        });
+
+        // fade in
+        const io = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((e) => {
+              if (e.isIntersecting) {
+                e.target.classList.add("in");
+                io.unobserve(e.target);
+              }
+            });
+          },
+          { threshold: 0.12 },
+        );
+        document.querySelectorAll(".fade").forEach((el) => io.observe(el));
+
+        // fixed CTA: hide while hero / quiz / final are visible
+        const cta = document.getElementById("fixed-cta");
+        const hideTargets = [
+          document.querySelector(".hero"),
+          document.getElementById("quiz"),
+          document.getElementById("final"),
+        ];
+        const visible = new Set();
+        const io2 = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((e) =>
+              e.isIntersecting
+                ? visible.add(e.target)
+                : visible.delete(e.target),
+            );
+            cta.classList.toggle("hide", visible.size > 0);
+          },
+          { threshold: 0.15 },
+        );
+        hideTargets.forEach((t) => io2.observe(t));
+
+        // bean finder
+        const questions = [
+          {
+            q: "朝いちばんに飲みたいのは？",
+            a: [
+              { t: "しぼりたてのオレンジジュース", e: "🍊", s: { asa: 2 } },
+              { t: "あたたかいほうじ茶", e: "🍵", s: { komo: 2 } },
+              { t: "ちょっと濃いめのカフェオレ", e: "🥛", s: { yoru: 2 } },
+            ],
+          },
+          {
+            q: "好きなチョコレートは？",
+            a: [
+              { t: "ベリー入りのフルーティーなもの", e: "🍓", s: { asa: 2 } },
+              { t: "ナッツ入りのミルクチョコ", e: "🥜", s: { komo: 2 } },
+              { t: "カカオ多めのビターなもの", e: "🍫", s: { yoru: 2 } },
+            ],
+          },
+          {
+            q: "コーヒーはどう飲むことが多い？",
+            a: [
+              { t: "ブラックで、そのまま", e: "☕", s: { asa: 1, komo: 1 } },
+              { t: "気分で、ミルクを入れたりも", e: "🔄", s: { komo: 2 } },
+              { t: "ミルクや砂糖をたっぷり", e: "🧁", s: { yoru: 2 } },
+            ],
+          },
+        ];
+        const results = {
+          asa: {
+            name: "朝もやブレンド（浅煎り）",
+            id: "bean-asa",
+            text: "フルーツのような明るい酸味が好きなあなたに。すっきりした後味で、ブラックでも飲みやすい一杯です。",
+          },
+          komo: {
+            name: "こもれびブレンド（中煎り）",
+            id: "bean-komo",
+            text: "甘い香りとバランスのよさを大切にするあなたに。ブラックでもミルク入りでもおいしい、お店の定番です。",
+          },
+          yoru: {
+            name: "夜ふかしブレンド（深煎り）",
+            id: "bean-yoru",
+            text: "しっかりした苦味とコクが好きなあなたに。ミルクと合わせても味が負けない、濃いめの一杯です。",
+          },
+        };
+        const area = document.getElementById("q-area");
+        const resultEl = document.getElementById("q-result");
+        const bars = document.querySelectorAll(".q-progress i");
+        let step = 0,
+          score = { asa: 0, komo: 0, yoru: 0 };
+
+        function render() {
+          bars.forEach((b, i) => b.classList.toggle("on", i <= step));
+          const cur = questions[step];
+          area.innerHTML = `<div class="q-title"><small>Q${step + 1} / ${questions.length}</small>${cur.q}</div>
+      <div class="q-options">${cur.a.map((a, i) => `<button type="button" data-i="${i}"><span class="emoji" aria-hidden="true">${a.e}</span>${a.t}</button>`).join("")}</div>`;
+          area.querySelectorAll("button").forEach((btn) =>
+            btn.addEventListener("click", () => {
+              const s = cur.a[+btn.dataset.i].s;
+              Object.keys(s).forEach((k) => (score[k] += s[k]));
+              step++;
+              step < questions.length ? render() : finish();
+            }),
+          );
+        }
+        function finish() {
+          // ties resolve toward the middle (komo), which suits most people
+          const order = ["komo", "asa", "yoru"];
+          const best = order.reduce((a, b) => (score[b] > score[a] ? b : a));
+          const r = results[best];
+          area.innerHTML = "";
+          document.getElementById("r-name").textContent = r.name;
+          document.getElementById("r-text").textContent = r.text;
+          document.getElementById("r-go").setAttribute("href", "#" + r.id);
+          resultEl.classList.add("show");
+          document
+            .querySelectorAll(".bean")
+            .forEach((b) => b.classList.toggle("picked", b.id === r.id));
+        }
+        document.getElementById("r-retry").addEventListener("click", () => {
+          step = 0;
+          score = { asa: 0, komo: 0, yoru: 0 };
+          resultEl.classList.remove("show");
+          document
+            .querySelectorAll(".bean")
+            .forEach((b) => b.classList.remove("picked"));
+          render();
+        });
+        render();
+      })();
+    </script>
+  </body>
+</html>
